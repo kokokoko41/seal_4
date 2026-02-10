@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_personal_page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.JS"></script>
+</head>
+<body onload="animateElements()">
+    <div class="content">
+        <h1 class="title"><b>Ленивые факты обо мне</b></h1>
+        <ol>
+            <li class="listEl">Я стараюсь много рисовать, потому что очень это люблю, но я просто ленивый seal</li>
+            <li class="listEl">Я люблю фантазировать под музончик</li>
+            <li class="listEl">Каждое утро я пью вкусный и горячий чай</li>
+            <li class="listEl">Стараюсь не провалиться в свои мысли, пока делаю домашку</li>
+        </ol>
+        <a href="index.html" class="prev-page">&lt&lt&lt&ltПредыдущая страница</a>
+        <a href="page3.html" class="next-page">Следующая страница>>>></a>
+    </div>
+    <script>
+        function animateElements() {        
+            setTimeout(() => {
+                document.querySelector('.title').classList.add('fade-in');
+                const liElements = document.querySelectorAll('.listEl');
+                liElements.forEach((element) => {
+                    element.classList.add('fade-in');
+                });
+            }, 100);
+        }
+    </script>
+</body>
+</html>

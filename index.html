@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_personal_page</title>
+    <style>
+        @import url('fonts/main_font.css');
+
+        * {
+            /* Сбрасывание стандартных стилей и добавление шрифтов */
+            margin: 0;
+            font-family: 'StratosSkyeng', sans-serif;
+        }
+
+        .content {
+            /* Эти два свойства нужны чтобы фон подстраивался на весь экран */
+            background-size: cover;
+            min-height: 100vh;
+            /* Пиши свой код ниже */
+            
+        }
+
+
+        /* Класс для расположения элементов в 1 ряд */
+        .in-one-line {
+            display: flex;
+            /* Отступ между элементами */
+            gap: 32px;
+        }
+        
+        /* Класс для центрирования страницы */
+        .center {
+            padding-left: calc(50% - 500px);  
+            padding-right: calc(50% - 500px);
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <!-- Пиши свой код в этом блоке -->
+         <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_personal_page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.JS"></script>
+</head>
+<body onload="animateElements()">
+    <div class="content">
+        <h1 class="title">Ленивая личная страница seal</h1>
+        <p class="name"><b>Глупе seal</b></p>
+        <div class="in-one-line"><img src="images/profile.png" alt="Крутая картинка профиля" class="main-img">
+        <p class="main-text">Привее!!!
+Я — тот самый ленивый seal, который умирает от усталости, занимаясь своим любимым делом. Здесь будет чутка усталых мыслей и немного seal</p></div>
+        <p class="list-title">Посмотриммм</p>
+        <ul>
+            <li class="listEl">Крутые (нет) факты обо мне</li>
+            <li class="listEl">Мои любимые мемы</li>
+            <li class="listEl">Мои любимые цитаты</li>
+        </ul>
+        <a href="page2.html" class="next-page">Следующая страница>>>></a>
+    </div>
+    <script>
+        function animateElements() {        
+            setTimeout(() => {
+                document.querySelector('.title').classList.add('fade-in');
+                document.querySelector('.name').classList.add('fade-in');
+                document.querySelector('.main-img').classList.add('fade-in');
+                document.querySelector('.main-text').classList.add('fade-in');
+                document.querySelector('.list-title').classList.add('fade-in');
+                const liElements = document.querySelectorAll('.listEl');
+                liElements.forEach((element) => {
+                    element.classList.add('fade-in');
+                });
+            }, 100);
+        }
+    </script>
+</body>
+</html>
+    </div>
+    <div class="in-one-line"></div> <!-- Используй этот блок чтобы расположить элементы в 1 ряд внутри этого блока -->
+</body>
+</html>
